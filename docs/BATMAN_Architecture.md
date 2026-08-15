@@ -1,4 +1,4 @@
-# BATMAN: Battlefield Analytics & Tactical Mission Assistance Network
+s# BATMAN: Battlefield Analytics & Tactical Mission Assistance Network
 ## Technical Architecture & Design Document — v2.0
 
 *Principal Defence Systems Architecture Proposal*
